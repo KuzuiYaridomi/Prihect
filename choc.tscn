@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://sh8p2deg76pt"]
+
+[ext_resource type="PackedScene" uid="uid://bmikjyjtqmbg8" path="res://choc-wrapper.glb" id="1_77rm6"]
+[ext_resource type="Script" path="res://choc.gd" id="2_choc"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ql73s"]
+size = Vector3(0.16101074, 0.47680664, 0.33862305)
+
+[node name="choc" type="Area3D" unique_id=1832095994]
+script = ExtResource("2_choc")
+
+[node name="choc-wrapper" parent="." unique_id=1634844364 instance=ExtResource("1_77rm6")]
+transform = Transform3D(0.22910903, 0, 0, 0, 0.048853975, 0, 0, 0, 0.07936327, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1522189267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0154418945, 0.26159668, 0.0015869141)
+shape = SubResource("BoxShape3D_ql73s")
